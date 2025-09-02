@@ -1,0 +1,65 @@
+// Mixin para o reset universal (*)
+.global-reset() {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: @font-family-base;
+}
+
+// Mixin para o container
+.container-base() {
+    max-width: @container-max;
+    width: 100%;
+    margin: 0 auto;
+}
+
+// Mixin para flex space-between (usado no header)
+.flex-space-between() {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+// Mixin para o menu horizontal
+.horizontal-menu() {
+    display: flex;
+}
+
+// Mixin para grid de produtos
+.products-grid(@cols: @grid-cols-desktop, @col-width: @grid-width-desktop, @gap: @grid-gap-desktop) {
+    margin-top: @products-margin-top;
+    display: grid;
+    grid-template-columns: repeat(@cols, @col-width);
+    column-gap: @gap;
+    row-gap: @grid-row-gap;
+    width: 100%;
+}
+
+// Mixin para botão de produto
+.product-button-style() {
+    display: block;
+    background-color: @button-states[normal];
+    color: @text-white;
+    text-align: center;
+    padding: @button-padding 0;
+    border-radius: @radius-button;
+    margin-top: @button-margin-top;
+    text-decoration: none;
+
+    &:hover {
+        background-color: @button-states[hover];
+    }
+}
+
+// Mixin para imagens responsivas com border-radius
+.responsive-image() {
+    width: 100%;
+    border-radius: @radius-image;
+}
+
+// Mixin para position sticky (header)
+.sticky-position() {
+    position: sticky;
+    top: 0;
+    left: 0;
+}

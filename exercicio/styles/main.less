@@ -1,0 +1,22 @@
+// main.less
+// Arquivo principal que importa todos os módulos LESS
+// Este arquivo quando compilado deve gerar um CSS idêntico ao main.css original
+
+// ORDEM DE IMPORTAÇÃO É IMPORTANTE!
+
+// 1. Variáveis primeiro (precisam estar disponíveis para todos os outros arquivos)
+@import "_variables.less";
+
+// 2. Mixins (podem usar as variáveis)
+@import "_mixins.less";
+
+// 3. Estilos base (reset global, body, etc)
+@import "_base.less";
+
+// 4. Componentes específicos
+@import "_header.less";
+@import "_navigation.less";  
+@import "_products.less";
+
+// 5. Responsividade por último (pode sobrescrever estilos anteriores)
+@import "_responsive.less";

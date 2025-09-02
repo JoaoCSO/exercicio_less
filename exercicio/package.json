@@ -1,0 +1,18 @@
+{
+  "name": "exercicio-less",
+  "version": "1.0.0",
+  "description": "Exercício de conversão CSS para LESS",
+  "main": "index.js",
+  "scripts": {
+    "build": "lessc styles/main.less main.css",
+    "watch": "lessc --watch styles/main.less main.css",
+    "build-compressed": "lessc styles/main.less main.css --clean-css",
+    "dev": "npm run watch"
+  },
+  "keywords": ["less", "css", "frontend"],
+  "author": "Seu Nome",
+  "license": "ISC",
+  "devDependencies": {
+    "less": "^4.2.0"
+  }
+}
